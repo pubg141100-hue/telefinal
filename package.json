@@ -1,0 +1,15 @@
+{
+  "name": "tg-bot-premku",
+  "version": "3.0.0",
+  "description": "Telegram Bot Reseller Premku v3",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "axios": "^1.7.2",
+    "better-sqlite3": "^9.4.3",
+    "node-cron": "^3.0.3"
+  }
+}
